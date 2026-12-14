@@ -55,5 +55,8 @@
     "license-checker": "^25.0.1",
     "path-browserify": "^1.0.1",
     "typescript": "5.8.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
